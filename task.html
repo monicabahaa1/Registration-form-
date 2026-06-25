@@ -1,0 +1,49 @@
+       <!DOCTYPE html>
+<html>
+    <head>
+        <title>Task</title>
+        <link rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="task.css">
+    </head>
+    <body>
+        <div><br>
+            <h1>Registration Form</h1>
+            <h3>Please fill out this form with the required information</h3>
+            <form>
+                <label for="fname" >Enter Your First Name:</label><br>
+            <input type="text" id="fname" name="fname"class="name" ><br></form>
+            <form>
+            <label for="lname">Enter Your Last Name:</label><br>
+            <input type="text" id="lname"  class="name" name="lname"><br></form>
+            <form>
+                <label for="email" >Enter Your Email:</label><br>
+                <input type="email" id="email"  class="name" name="email"><br></form>
+                <form>
+                <label for="pass" >Enter Your Password:</label><br>
+                <input type="password" id="pass" class="name" name="password"><br>
+            </form>
+            <hr>
+        <form class="buttons">
+        <input type="radio">
+        <label class="acc">Personal Account</label><br><br>
+        <input type="radio">
+        <label class="acc">Business Account</label><br><br>
+        <input type="checkbox">
+        <label class="acc">I accept the <u>terms and conditions</u></label>
+        </form>
+        <hr>
+        <form>
+            <label for="pic">Upload profile picture:</label><br>
+            <input type="file" class="name" name="pic"><br><br>
+            <label for="age">Input your age (years):</label><br>
+            <input type="number" name="age" class="name"><br><br>
+            <label for="opinion">How did you hear about us?</label><br>
+            <input type="text" id="opinion" name="opinion"><br><br>
+            <label for="bio">Provide a bio:</label><br>
+            <textarea placeholder="I like coding on the beach..."></textarea><br>
+            <input type="submit" value="Submit" id="submit">
+        </form>
+        </div>
+    </body>
+</html>
